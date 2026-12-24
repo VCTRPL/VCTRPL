@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=E50914)](https://www.linkedin.com/in/victor-paula-3b6a603b3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=E50914)](https://www.linkedin.com/in/victor-reis-paula)
 [![Instagram](https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=E50914)](https://www.instagram.com/victor3rp/)
 [![Gmail](https://img.shields.io/badge/Gmail-0D0D0D?style=for-the-badge&logo=gmail&logoColor=E50914)](mailto:victorreis200813@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0D0D0D?style=for-the-badge&logo=whatsapp&logoColor=E50914)](https://wa.me/5531997777135)
@@ -75,7 +75,7 @@ Estou construindo minha base em programação e desenvolvimento de software, cri
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-E50914?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-paula-3b6a603b3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-E50914?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-reis-paula)
 [![Instagram](https://img.shields.io/badge/Instagram-Seguir-E50914?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/victor3rp/)
 [![Gmail](https://img.shields.io/badge/E--mail-Enviar-E50914?style=for-the-badge&logo=gmail&logoColor=white)](mailto:victorreis200813@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chamar-E50914?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5531997777135)
@@ -119,7 +119,7 @@ HTML · CSS · JavaScript · Java · Python · Node.js · Git · GitHub
 
 ### 📬 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/victor-paula-3b6a603b3/) · [Instagram](https://www.instagram.com/victor3rp/) · [E-mail](mailto:victorreis200813@gmail.com) · [WhatsApp](https://wa.me/5531997777135)
+[LinkedIn](https://www.linkedin.com/in/victor-reis-paula) · [Instagram](https://www.instagram.com/victor3rp/) · [E-mail](mailto:victorreis200813@gmail.com) · [WhatsApp](https://wa.me/5531997777135)
 
 </details>
 
